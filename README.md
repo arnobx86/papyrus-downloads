@@ -57,15 +57,23 @@ Use the same account on your phone and PC to see the same shop.
 - Invoices to print or save as PDF, with a customer copy and an office copy, and your own logo, terms and signature
 - Returns that put stock, payment and balance back
 - Sale and purchase history, with search and filters for unpaid, returned and date
+- New sales without internet, sent when it returns
+- Barcode scanning with the phone camera, or a USB scanner on a PC
+- Small receipts on 58 or 80 mm paper
+- Quotations that you can turn into a sale (optional)
 
 **Products and stock**
 - Products with a picture, SKU, unit, purchase price and MRP
 - A low stock warning for each product, and a purchase started from the low stock list
-- A product list you can export to Excel
+- A stock count that corrects your stock, with a reason for each difference
+- A product list you can export to Excel, and products you can bring in from Excel
+- Serial and IMEI numbers, to find a sale and its warranty (optional)
+- Expiry dates, to see what expires soon (optional)
 
 **Dues**
 - What each customer owes you, and what you owe each supplier
 - Every payment, sale and purchase of a person on one page
+- The day each customer promised to pay, and a list of who should pay now, with EMI installments
 - Payment reminders by SMS or WhatsApp
 
 **Money**
@@ -75,6 +83,8 @@ Use the same account on your phone and PC to see the same shop.
 **Reports**
 - Daily cash flow, with opening and closing balance
 - Monthly revenue, cost and profit
+- Best and slow sellers
+- A daily summary notification for the owner when the shop closes
 - Printing, PDF and Excel
 
 **Team and outlets**
@@ -102,11 +112,13 @@ Use the same account on your phone and PC to see the same shop.
 1. **Create an account** with your phone and email. Papyrus sends a 6-digit code by SMS, or by email if you choose.
 2. **Create a shop** with its name, phone and address. A Cash wallet is made for you.
 3. **Choose your language** in **Settings**, then **Language**.
-4. **Add your products** with their purchase price, MRP and unit. Stock starts at 0.
-5. **Record a purchase** for the goods you already have. This fills your stock.
+4. **Add your products** with their purchase price, MRP and unit, or [bring them in from Excel](#bring-in-products-from-excel).
+5. **Fill your stock.** Record a purchase for goods you are buying, or use [Stock count](#count-your-stock) for what is already on the shelf.
 6. **Record your first sale.**
 
 To put your logo, address, terms and signature on invoices, open **Settings**, then **Invoice settings**.
+
+Quotations, serial numbers and expiry dates are off at first. The owner turns on the ones the shop needs in **Settings**, under **Extra tools**. They then appear on the **Buy, sell** page on a phone and in the menu on the left on a PC.
 
 ## How to use Papyrus
 
@@ -121,9 +133,31 @@ On a phone, use the four buttons at the bottom: **Home**, **Buy, sell**, **Dues*
 
 Stock goes down, the wallet goes up, and anything unpaid is added to the customer's due. For installments, choose **EMI** under **Payment terms**.
 
+### Sell without internet
+
+Make the sale as usual. Papyrus keeps it on your device and sends it by itself when the internet returns. A bar at the top shows how many sales are waiting. Tap it to see them or to choose **Send now**.
+
+Open Papyrus once with internet first, so your products are saved on the device. Do not remove the app while sales are waiting, because they are only on that device.
+
+### Scan barcodes
+
+1. Save each product's barcode as its **SKU** when you add or edit the product. You can scan it in.
+2. In a new sale, tap **Scan** on your phone and hold the barcode in front of the camera. On a PC, scan with a USB scanner.
+
+Scanning the same product again adds one more. You can also scan in the product list and in a stock count.
+
 ### Print or share an invoice
 
 Open any sale or purchase, then use the buttons at the top to print it or save it as a PDF.
+
+### Print a small receipt
+
+1. Open a sale and tap the receipt button at the top, or tap **Receipt** right after saving a sale.
+2. Choose the **Paper width**, 58 or 80 mm.
+3. Choose your **Printer**. On a phone, pair a Bluetooth receipt printer first. On a PC, choose one that is installed on it.
+4. Tap **Print**.
+
+If your printer does not work this way, choose **Print another way** to use your device's own print window.
 
 ![An invoice in Papyrus](images/pc-invoice.jpg)
 
@@ -142,6 +176,35 @@ Open **Dues** to see each person's balance. Green is money you will get, and red
 - Tap a name to see their entries, sales and purchases, and tap an invoice to open it.
 - When someone pays, open their page and add the payment.
 - To remind a customer, tap the `…` menu and choose **Send reminder**, then SMS or WhatsApp.
+- To write down when a customer will pay, choose **Set payment day** in the same menu. You can also choose it in a new sale, under **Will pay the rest on**.
+- Open **Collection list** to see who should pay today, who is late, and which EMI installments are due.
+
+### Count your stock
+
+1. Open **Products**, tap the `…` menu and choose **Stock count**. On a PC it is also in the menu on the left.
+2. Add or scan a product and write how many you counted.
+3. If the number is different, choose why, such as damaged, lost or starting stock.
+4. Tap **Save**.
+
+The stock is corrected. Money and profit stay as they are.
+
+### Bring in products from Excel
+
+1. Open **Products**, tap the `…` menu and choose **Import from Excel**.
+2. Choose **Get a file to fill in** for a ready file, or use your own. Its first row needs headings, such as Product name, SKU, Purchase price, MRP, Stock and Unit.
+3. Tap **Choose the Excel file**, check what Papyrus found, then import.
+
+### Make a quotation
+
+Turn on **Quotations** in **Settings** first. Then open **Buy, sell**, then **Quotations**, and tap **New quotation**. It changes no stock or money. When the customer agrees, open it and tap **Turn into a sale**.
+
+### Find a serial or IMEI number
+
+Turn on **Serial numbers** in **Settings** first. In a sale, add the serial numbers under the item. Later, open **Buy, sell**, then **Find a serial number**, to see who bought it, when, and its warranty.
+
+### Watch expiry dates
+
+Turn on **Expiry dates** in **Settings** first. Add the date to an item in a purchase. For goods already on the shelf, open **Buy, sell**, then **Expiry dates**, and tap **Add date**. The same page shows what has expired and what expires within 30 or 90 days.
 
 ### Record income and expenses
 
@@ -151,6 +214,9 @@ Open **Money** and tap **Add transaction** for rent, bills or other income and c
 
 - **Daily report:** opening balance, money in, money out and closing balance for a day.
 - **Monthly report:** revenue, cost and profit for a month, with every item sold.
+- **Best and slow sellers:** what sold most, and what is in stock but did not sell.
+
+To get the day's sales, cash and new dues as a notification, the owner turns on **Daily summary** in **Settings** and chooses when the shop closes. It is set separately on each device and needs internet. On a PC, Papyrus must be running.
 
 ![The monthly report](images/pc-monthly-report.jpg)
 
@@ -200,7 +266,7 @@ If you have an older version, install the [newest one](https://github.com/arnobx
 ## Common questions
 
 **Does it work without internet?**
-You can look at the products, sales, purchases, balances and transactions you opened before. Adding or changing anything needs internet.
+You can make new sales, and look at the products, sales, purchases, balances and transactions you opened before. The sales are sent when the internet returns. Other changes, such as purchases and payments, need internet.
 
 **Can I use it on my phone and PC together?**
 Yes. Sign in with the same account on both.
